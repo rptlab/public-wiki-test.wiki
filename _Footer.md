@@ -1,1 +1,1 @@
-This is a custom footer for the wiki
+Visit our [website](https://www.reportlab.com/) for more details
