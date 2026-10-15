@@ -3,7 +3,7 @@
 
 
 This topic will show you how to start creating dynamic PDFs quickly, using Report Markup Language and our
-[preppy](/preppy/) preprocessor together.
+[preppy](./preppy/) preprocessor together.
 
 [Click here for the full PDF Userguide](https://www.reportlab.com/docs/rml2pdf-userguide.pdf) , which we are currently porting to HTML
 
@@ -14,7 +14,7 @@ Many of the tags are deliberately similar to HTML, but RML doesn't have CSS - it
 The PDF document output is generated from the RML using the python module 'rml2pdf'.
 
 RML is normally used in conjuction with a templating system.  All our examples include ReportLab’s  `Preppy` templating system. It was developed in late 2000 and has been in continual production use ever since then. It is open source (BSD-license), as simple as possible (one module), and very quick to execute.
-Read more about `Preppy` [here](/preppy/)
+Read more about `Preppy` [here](./preppy/)
 
 You may, if you prefer, use a different templating system or any other technique to generate the full RML for conversion.
 
