@@ -22,7 +22,7 @@ A simple snippet of a template using Preppy to generate RML is here, taken from 
 
 ![Image]({{static_root}}rmlfornewbies/intro-code-sample.png)<br/>
 
-##About this document
+## About this document
 This document is designed to get you up and running with RML quickly. It demonstrates the basics of laying out
 simple documents and formatting the contents, with examples throughout.
 
@@ -32,7 +32,7 @@ test documents.
 
 Work through this guide from start to finish, and you will cover all the major concepts, and end up with some nice looking pdf output.
 
-##Running the examples
+## Running the examples
 You need a text editor and a working ReportLab PLUS setup. There are a number of ways to run these examples. 
 
 One such option;
@@ -66,7 +66,7 @@ A pdf named 'outputfile.pdf' will be created in the current directory.
 `rlextra/rml2pdf/rml.dtd`. This tells you about all the available RML tags, and their required and optional parameters. See the next section for more details.
 * Other documentation on [this site](/)
 
-##Using the DTD
+## Using the DTD
 A 'Document Type Definition' is the standard way to define an XML dialect. It formally sets out the building
 blocks of an XML document, with a list of legal elements and attributes. 
 
@@ -77,7 +77,8 @@ or its parameters, search in this document for the tag name and you will see it'
 
 There's more information about how to read the DTD in the FAQ at the end of this document.
 
-##The structure of a document.
+## The structure of a document
+
 When designing a document in RML, the main concept to grasp is the difference between the static elements on
 the page, and 'flowables'.
 
@@ -121,7 +122,7 @@ page.
 
 This is a simplified version of the truth, and there are exceptions to all this, but that comes later...
 
-##Common Conventions in RML
+## Common Conventions in RML
 1. Colours can be specified in three ways in RML: as html-style 'named' colours (eg. "red"); as rgb values (eg.
 "#004A8D") or as CMYK (eg. "#ff99001f")
 
@@ -133,41 +134,43 @@ This is a simplified version of the truth, and there are exceptions to all this,
 ## Lessons
 
 ### 1: Hello World : One simple frame on a page
-
-=== "RML"
-	``` xml
-		<!DOCTYPE document SYSTEM "rml.dtd">
-		<document filename="example_01.pdf">
-		 <template>
-			 <!--this section contains elements of the document -->
-			 <!--which are FIXED into position. -->
-			 <pageTemplate id="main">
-				<frame id="first" x1="100" y1="400" width="150" height="200"/>
-			 </pageTemplate>
-		 </template>
-		 <stylesheet>
-		 <!--this section contains the STYLE information for -->
-		 <!--the document, but there isn't any yet. The tags still -->
-		 <!--have to be present, however, or the document won't compile.-->
-		 </stylesheet>
-		 <story>
-		 <!--this section contains the FLOWABLE elements of the -->
-		 <!--document. These elements will fill up the frames -->
-		 <!--defined in the <template> section above. -->
-		 <para>
+``` xml
+<!DOCTYPE document SYSTEM "rml.dtd">
+<document filename="example_01.pdf">
+	<template>
+		<!--this section contains elements of the document -->
+		<!--which are FIXED into position. -->
+		<pageTemplate id="main">
+			<frame id="first" x1="100" y1="400" width="150" height="200"/>
+		</pageTemplate>
+	</template>
+	<stylesheet>
+		<!--this section contains the STYLE information for -->
+		<!--the document, but there isn't any yet. The tags still -->
+		<!--have to be present, however, or the document won't compile.-->
+	</stylesheet>
+	<story>
+		<!--this section contains the FLOWABLE elements of the -->
+		<!--document. These elements will fill up the frames -->
+		<!--defined in the <template> section above. -->
+		<para>
 			Welcome to RML!
-		 </para>
-		 <para>
+		</para>
+		<para>
 			This is the "story". This is the part of the RML document where  your text is placed.
-		 </para>
-		 <para>
+		</para>
+		<para>
 			It should be enclosed in "para" and "/para" tags to turn it into paragraphs.
-		 </para>
-		 </story>
-		</document>
-	```
-=== "Output"
-	![Image]({{static_root}}rmlfornewbies/png_examples/example1.png)<br/>
+		</para>
+	</story>
+</document>
+```
+
+Which produces:
+
+<img width="1305" height="511" alt="example1" src="https://github.com/user-attachments/assets/e7ed5b96-5072-49a9-8b37-0b6f468ef773" />
+
+<br/>
 
 Run the above example as outlined in the section above called [Running the examples](#running-the-examples). Open the output file
 ('example_01.pdf') and you will see a basic document with some text in the middle of the page. Note the following about the RML:
@@ -194,48 +197,47 @@ So for a basic bit of text on a page, you define a frame in a position you like,
 
 ### 2: Two frames, text flowing between them.
 
-=== "RML"
-	``` xml
-		<!DOCTYPE document SYSTEM "rml.dtd">
-		<document filename="example_02.pdf">
-			<template showBoundary="1"> <!--Debugging is now turned on, frame outlines -->
-				<!--will appear on the page -->
-				<pageTemplate id="main">
-					<!-- two frames are defined here: -->
-					<frame id="first" x1="100" y1="400" width="150" height="200"/>
-					<frame id="second" x1="300" y1="400" width="150" height="200"/>
-				</pageTemplate>
-			</template>
-			<stylesheet>
-			<!-- still empty...-->
-			</stylesheet>
-			<story>
-				<para>
-					Welcome to RML.
-				</para>
-				<para>
-					This is the part of the RML document where your text is placed.
-				</para>
-				<para>
-					 It should be enclosed in &lt;para&gt; and &lt;/para&gt; tags to turn
-					 it into paragraphs.
-				</para>
-				<para>
-					 You should now be able to see borders around the two frames on this
-					 page, because showBoundary="1" in the template section at the top.
-					 Set it to 0 and the black borders will disappear.
-				</para>
-				<para>
-					 This is an extra paragraph which is a bit longer. It is supposed to
-					 fill up the rest of the current frame, and demonstrates what happens
-					 when a frame fills up with text. It should start flowing into the next
-					 frame. blah blah waffle waffle lorem ipsum etc etc
-				</para>
-			</story>
-		</document>
-	```
-=== "Output"
-	![Image]({{static_root}}rmlfornewbies/png_examples/example2.png)<br/>
+``` xml
+<!DOCTYPE document SYSTEM "rml.dtd">
+<document filename="example_02.pdf">
+	<template showBoundary="1"> <!--Debugging is now turned on, frame outlines -->
+		<!--will appear on the page -->
+		<pageTemplate id="main">
+			<!-- two frames are defined here: -->
+			<frame id="first" x1="100" y1="400" width="150" height="200"/>
+			<frame id="second" x1="300" y1="400" width="150" height="200"/>
+		</pageTemplate>
+	</template>
+	<stylesheet>
+	<!-- still empty...-->
+	</stylesheet>
+	<story>
+		<para>
+			Welcome to RML.
+		</para>
+		<para>
+			This is the part of the RML document where your text is placed.
+		</para>
+		<para>
+			 It should be enclosed in &lt;para&gt; and &lt;/para&gt; tags to turn
+			 it into paragraphs.
+		</para>
+		<para>
+			 You should now be able to see borders around the two frames on this
+			 page, because showBoundary="1" in the template section at the top.
+			 Set it to 0 and the black borders will disappear.
+		</para>
+		<para>
+			 This is an extra paragraph which is a bit longer. It is supposed to
+			 fill up the rest of the current frame, and demonstrates what happens
+			 when a frame fills up with text. It should start flowing into the next
+			 frame. blah blah waffle waffle lorem ipsum etc etc
+		</para>
+	</story>
+</document>
+```
+
+<img width="1306" height="760" alt="example2" src="https://github.com/user-attachments/assets/6a976964-135d-40d8-b984-25500adc2570" />
 
 Lesson number two demonstrates two new features.
 Firstly, the `<template>` tag now has an attribute, showBoundary, set to 1. This draws an outline around the
