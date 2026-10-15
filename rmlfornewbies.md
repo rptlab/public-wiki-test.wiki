@@ -3,7 +3,7 @@
 
 
 This topic will show you how to start creating dynamic PDFs quickly, using Report Markup Language and our
-[preppy](../preppy/index.md) preprocessor together.
+[preppy](../preppy/) preprocessor together.
 
 [Click here for the full PDF Userguide](https://www.reportlab.com/docs/rml2pdf-userguide.pdf) , which we are currently porting to HTML
 
@@ -14,7 +14,7 @@ Many of the tags are deliberately similar to HTML, but RML doesn't have CSS - it
 The PDF document output is generated from the RML using the python module 'rml2pdf'.
 
 RML is normally used in conjuction with a templating system.  All our examples include ReportLab’s  `Preppy` templating system. It was developed in late 2000 and has been in continual production use ever since then. It is open source (BSD-license), as simple as possible (one module), and very quick to execute.
-Read more about `Preppy` [here](../preppy/index.md)
+Read more about `Preppy` [here](../preppy/)
 
 You may, if you prefer, use a different templating system or any other technique to generate the full RML for conversion.
 
@@ -61,10 +61,10 @@ rml2pdf.go(rml,'outputfile.pdf')
 ```
 A pdf named 'outputfile.pdf' will be created in the current directory.
 
-##Reference Help
+## Reference Help
 * The ultimate reference document for the RML tags is the Document Type Definition; located in
 `rlextra/rml2pdf/rml.dtd`. This tells you about all the available RML tags, and their required and optional parameters. See the next section for more details.
-* Other documentation on [this site](../index.md)
+* Other documentation on [this site](/)
 
 ##Using the DTD
 A 'Document Type Definition' is the standard way to define an XML dialect. It formally sets out the building
