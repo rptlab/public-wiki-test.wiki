@@ -1,4 +1,4 @@
-[Home](./)
-[Installation](./install/)
-[Demos](./demos/)
-[Developer FAQs](./developerfaqs/)
+[Home](./)<br/>
+[Installation](./install/)<br/>
+[Demos](./demos/)<br/>
+[Developer FAQs](./developerfaqs/)<br/>
