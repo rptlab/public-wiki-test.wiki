@@ -1,23 +1,4 @@
-    - Home: index.md
-    - Installation: install/Installation.md
-    - Demos: demos/index.md
-    - Developer FAQs: developerfaqs/index.md
-    - 'Builds and Releases': 
-        - Builds and Releases Overview: releases/index.md
-        - Release Notes 5.0: releases/notes/whats-new-50.md
-        - Release Notes 4.5.0: releases/notes/whats-new-45.md
-        - Release Notes 4.4.0: releases/notes/whats-new-44.md
-        - Release Notes 4.0: releases/notes/whats-new-40.md
-        - Release Notes 3.6.13: releases/notes/whats-new-3613.md
-        - Release Notes 3.6: releases/notes/whats-new-36.md
-        - Release Notes 3.5: releases/notes/whats-new-35.md
-        - Release Notes 3.4: releases/notes/whats-new-34.md
-        - Release Notes 3.3: releases/notes/whats-new-33.md
-        - Release Notes 3.2: releases/notes/whats-new-32.md
-        - Release Notes 3.1: releases/notes/whats-new-31.md
-        - Release Notes 3.0: releases/notes/whats-new-30.md
-        - Release Notes 2.7: releases/notes/whats-new-27.md
-        - Release Notes 2.6: releases/notes/whats-new-26.md
-        - Release Notes 2.4: releases/notes/whats-new-24.md
-        - Release Notes 2.3: releases/notes/whats-new-23.md
-        - Release Notes 2.2: releases/notes/whats-new-22.md
+[Home](/)
+[Installation](/install/Installation.md)
+[Demos](/demos/index.md)
+[Developer FAQs](/developerfaqs/index.md)
